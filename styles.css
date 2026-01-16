@@ -1,0 +1,85 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.header {
+    text-align: center;
+}
+
+.avatar {
+    width: 250px;
+    height: 250px;
+}
+
+.header__title {
+    font-size: 28px;
+}
+
+.header__subtitle {
+    color: rgb(94, 83, 255);
+}
+
+main {
+    border: 1px solid darkblue;
+    text-align: center;
+}
+
+.skills ol {
+    list-style: none;
+}
+
+.frog {
+    width: 250px;
+    height: 250px;
+}
+
+.separator {
+    width: 50%;
+    height: 3px;
+    background-color: brown;
+}
+.video iframe{
+    width: 800px;
+    height: 490px;
+    border: none;
+}
+
+.ed__table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.ed__table th, 
+.ed__table td {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+.quote {
+    font-size: 32px;
+}
+
+.form {
+    width: 600px;
+    margin: 0 auto;
+}
+
+.form__control {
+    width: 100%;
+
+}
+
+.control--text {
+    width: 70%;
+}
+
+footer {
+    height: 100px;
+    text-align: center;
+    background-color: rgb(255, 218, 164);
+}
+
+.contacts_link {
+    text-decoration: none;
+    color: #000;
+}
